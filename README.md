@@ -1,65 +1,37 @@
-# 👋 Hi, I'm Fernando Silva
+# Fernando Sousa
 
-💻 IT Technician | Automation | Systems  
-🚀 Passionate about technology, problem-solving and applied innovation
+**Full-stack developer & IT lead** — Rio de Janeiro, Brasil.
 
----
+Eu projeto, construo e opero os sistemas que um cartório de registro civil usa todos os dias: do banco de dados ao deploy, com usuários e prazos reais. Portfólio completo com estudos de caso: **[fernando-sousa.pages.dev](https://fernando-sousa.pages.dev)**
 
-## 🧠 About me
+## Em produção
 
-I have been involved with technology and computing since the age of 12, when I built my
-first computer using salvaged and recycled parts. What started as curiosity quickly
-became a long-term passion for understanding how systems work from the inside out.
+| Sistema | O que é | Stack |
+|---|---|---|
+| **Central Prime** | Helpdesk & ITSM multitenant para dois cartórios — chamados com SLA, inventário com agente nativo Windows, comunicador interno, qualidade, auditoria imutável (ISO 27001 / ITIL v4 / LGPD). 1.083 testes. | TypeScript · React · PostgreSQL (RLS) · Docker · C# |
+| **PALEO** | Leitura e indexação de livros registrais: PDF/foto → campos com evidência → revisor humano → XML validado no XSD do sistema oficial. 600+ testes, 91% de cobertura no pipeline. | Python · FastAPI · PostgreSQL · React |
+| **Terrax** | Geoportal de análise de imóveis rurais: pipeline geoespacial com 6 fontes públicas (Copernicus, Sentinel-2, MapBiomas, INPE, ANM, SICAR), PWA 3D offline e app iOS. | Python/GDAL · MapLibre · SwiftUI |
+| **Bots financeiros** | Automação de contas a pagar e lançamentos no WhatsApp: deduplicação, planilha/Drive, backup cifrado em 3 destinos. 240+ testes. | Python · FastAPI · Docker |
+| **Triagem de e-mail** | Classificação da caixa de atendimento com checklists oficiais e rascunho de resposta; painel com métricas. 2.171 e-mails/mês. | Node.js · Gmail API · Docker |
 
-I am a certified IT Technician with around 1.5 years of professional experience in a
-computer repair and technical support environment. My work includes user support,
-system maintenance, hardware and software troubleshooting, and integration with
-retail systems.
+Os repositórios acima são privados (dados de cartório). Arquitetura, decisões e métricas estão nos estudos de caso do [portfólio](https://fernando-sousa.pages.dev).
 
-My background covers general IT, programming and automation, with practical experience
-using Python, Lua and C to build simple, efficient and reliable solutions focused on
-real-world problems.
+## Open source
 
----
+- **[godlypaper](https://github.com/fsilva-it/godlypaper)** — live wallpapers para macOS (vídeo + web), Swift nativo, CI, releases com Sparkle
+- **[godlypaper-gallery](https://github.com/fsilva-it/godlypaper-gallery)** — galeria comunitária com moderação por PR, zero infra
+- **[homebrew-godlypaper](https://github.com/fsilva-it/homebrew-godlypaper)** — tap do Homebrew
+- **[python-automation](https://github.com/fsilva-it/python-automation)** — scripts de automação para tarefas reais
 
-## 🛠️ Technologies & Tools
+## Stack
 
-- **Programming Languages:** Python, Lua, C  
-- **Operating Systems:** Windows, Linux (Fedora)  
-- **Version Control:** Git, GitHub  
-- **IT Areas:** Technical Support, Automation, Systems  
-- **Other Skills:** Hardware, Software, Office Tools, Customer Support
+`TypeScript/Node` `Python/FastAPI` `React` `PostgreSQL` `Swift` `C#` `Docker` `Linux` `Windows Server/AD` `Cloudflare` `PowerShell` `Git`
 
----
+## Como eu trabalho
 
-## 📂 Featured Projects
+- Testes antes de publicar; correção provada por mutação quando dá
+- Segurança como requisito: segredos fora do código, RBAC default-deny, criptografia em repouso
+- Documentação viva: ponto de retomada, changelog e decisões em todo projeto
+- Operação de verdade: backup com restauração provada, monitoramento, plano de volta em cada deploy
 
-This profile showcases repositories focused on automation, systems programming
-and real-world IT experiences.  
-Each project is documented to clearly explain its purpose, implementation
-and learning outcomes.
-
----
-
-## 🎯 Professional Focus
-
-- IT Support and Systems  
-- Automation and productivity tools  
-- Programming applied to real problems  
-- Continuous technical learning and improvement
-
----
-
-## 🌎 Languages
-
-- Portuguese — Native  
-- English — Intermediate to Fluent  
-
----
-
-## 🔐 SSH Access
-
-If you prefer working via SSH, you can clone my repositories using:
-
-```bash
-git@github.com:fsilva-it/<repository-name>.git
+📫 **Contato:** [GitHub](https://github.com/fsilva-it) · [fernandosilva5919@outlook.com](mailto:fernandosilva5919@outlook.com)
