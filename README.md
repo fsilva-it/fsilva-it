@@ -1,6 +1,6 @@
 # Fernando Sousa
 
-**Full-stack developer & IT lead** — Rio de Janeiro, Brasil.
+**Full-stack developer & IT lead na Prime Cloud** — Rio de Janeiro, Brasil.
 
 Eu projeto, construo e opero os sistemas que um cartório de registro civil usa todos os dias: do banco de dados ao deploy, com usuários e prazos reais. Portfólio completo com estudos de caso e demonstrações interativas: **[fernandosousa.dev](https://fernandosousa.dev)**
 
